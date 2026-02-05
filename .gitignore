@@ -1,0 +1,19 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+.env
+
+# Project specific
+temp/
+output/
+rag/vector_store/
+*.pt
+
+# Tools
+.vscode/
+.idea/

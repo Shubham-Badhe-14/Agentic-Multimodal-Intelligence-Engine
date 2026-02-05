@@ -1,0 +1,12 @@
+
+streamlit
+ultralytics
+google-generativeai
+chromadb
+sentence-transformers
+pydantic
+opencv-python-headless
+python-dotenv
+Pillow
+numpy
+tenacity
